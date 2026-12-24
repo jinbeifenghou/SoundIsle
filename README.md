@@ -1,6 +1,16 @@
-# 声屿
+<img src="Assets/AppIcon.png" alt="声屿" width="104">
 
-macOS 菜单栏应用，使用 SwiftUI、AppKit 和 Core Audio。随附的本机签名版本面向 Apple Silicon。需要 macOS 14.2 或更高版本和双声道默认输出。
+# 声屿 · SoundIsle
+
+视频会议时想把背景音乐调低，又不想改变通话音量？打开声屿的菜单栏面板，在「播放中」找到音乐应用，拖动滑块即可。每个应用都能单独静音，音量设置保存在本机。
+
+无需安装虚拟声卡。首次调低应用音量时，macOS 会请求系统音频录制权限。音频仅在内存中处理。首次启动会注册登录项，可在面板底部关闭。
+
+**[下载声屿最新版 DMG](https://github.com/jinbeifenghou/SoundIsle/raw/refs/heads/downloads/SoundIsle.dmg)**　·　[SHA-256 校验文件](https://github.com/jinbeifenghou/SoundIsle/blob/downloads/SHA256SUMS.txt)
+
+macOS 14.2 或更高版本 · Apple 芯片 · 双声道默认输出
+
+打开 DMG，将「声屿.app」拖到「应用程序」文件夹，再从那里启动。安装包采用本地临时签名，未经 Apple 公证，macOS 可能阻止首次打开。
 
 ## 使用
 
